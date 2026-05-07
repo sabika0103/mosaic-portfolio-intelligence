@@ -1,53 +1,149 @@
 # Mosaic Portfolio Intelligence
+Mosaic Portfolio Intelligence
+Explainable Product Portfolio Intelligence System for Mosaic Wellness category heads.
+Live Demo
+https://build-a-production-quality-product.vercel.app/
+GitHub Repository
+https://github.com/sabika0103/mosaic-portfolio-intelligence/tree/main
 
-Production-quality Product Portfolio Intelligence Dashboard for Mosaic Wellness category heads.
+Overview
+This project is a deterministic portfolio intelligence system designed to help category heads decide:
 
-## Architecture
 
-The app separates deterministic portfolio truth from AI interpretation:
+what to kill
 
-- `src/lib/portfolio/pipeline.ts` fetches all SKU pages, cleans data, computes derived metrics, assigns signals, classifies SKUs, generates reasons, and builds executive/channel summaries.
-- `src/lib/portfolio/benchmarks.ts` owns percentile benchmarking and the peer hierarchy: subcategory peers first, category fallback when subcategory peer count is below 15.
-- `src/lib/portfolio/ai-prompts.ts` contains AI prompt structures. AI receives enriched deterministic outputs only and must not calculate metrics, percentiles, signals, or classifications.
-- `src/components/*` renders the operating dashboard and does not recalculate SKU truth.
 
-Every enriched SKU includes `deterministic_trace`:
+what to scale
 
-- `benchmark_scope_used`
-- `percentile_values_used`
-- `signal_inputs`
-- `classification_trigger_conditions`
 
-This keeps every decision auditable and gives AI summaries deterministic evidence to cite instead of unsupported reasoning.
+what to monitor
 
-## Deterministic Logic
 
-Signals use category/subcategory-relative percentiles:
+and why
 
-- Demand: `monthly_units` against P25/P75.
-- Profitability: `monthly_profit` against P25/P75.
-- Marketing Efficiency: `MER = margin_per_unit / marketing_cost_per_unit` against P25/P75.
-- Inventory Health: `inventory_value = (days_of_inventory / 30) * monthly_units * cogs` against P25/P75.
-- Potential Score: weighted percentile score from `margin_pct`, `customer_score`, `MER`, and `monthly_profit`, then benchmarked against P25/P75.
 
-Taxonomy is normalized during cleaning:
+across 600+ SKUs.
+Unlike traditional dashboards, the system focuses on:
 
-- `category` is normalized into `normalized_category`.
-- `subcategory` and `sub_category` are normalized into `normalized_subcategory`.
-- Missing subcategory values fall back to `Unknown`.
-- Benchmarking, percentile computation, and peer grouping use only normalized taxonomy fields.
 
-Customer health applies operational ecommerce standards:
+operational decision-making
 
-- Strong: rating >= 4.5, repeat rate above peer median, return rate below peer median.
-- Moderate: rating between 4.2 and 4.49.
-- Weak: rating below 4.2 or return rate above peer P75.
 
-## Run
+capital allocation
 
-```bash
-npm install
-npm run dev
-```
 
-Then open `http://localhost:3000`.
+explainability
+
+
+portfolio prioritization
+
+
+
+Key Features
+
+
+Deterministic SKU classification engine
+
+
+Percentile-based benchmarking
+
+
+Taxonomy normalization
+
+
+Hidden Gem opportunity detection
+
+
+Zombie SKU identification
+
+
+MER (Marketing Efficiency Ratio) analysis
+
+
+Inventory capital intelligence
+
+
+Customer health scoring
+
+
+Executive operational dashboard
+
+
+
+Classification System
+Zombie
+Low-performing SKUs consuming inventory or marketing capital without sufficient return.
+Hidden Gem
+Operationally strong SKUs with underdeveloped demand relative to fundamentals.
+ROI Champion
+High-performing scalable SKUs with strong profitability and customer signals.
+Watchlist
+Mixed-signal SKUs requiring operational monitoring.
+
+Benchmarking Logic
+Products are benchmarked against operationally similar products using:
+
+
+subcategory peers
+
+
+category fallback for low peer counts
+
+
+This ensures benchmarking reflects realistic business behavior instead of global thresholds.
+
+Tech Stack
+
+
+Next.js
+
+
+TypeScript
+
+
+Chart.js
+
+
+Vercel
+
+
+
+Dashboard Philosophy
+The system separates:
+
+
+deterministic truth generation
+from
+
+
+AI/business interpretation
+
+
+This improves:
+
+
+explainability
+
+
+auditability
+
+
+operational trust
+
+
+Future Improvements
+
+
+Channel-specific benchmarking
+
+
+Executive AI reasoning layer
+
+
+Time-series portfolio intelligence
+
+
+Trend monitoring
+
+
+bility.
