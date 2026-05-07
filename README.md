@@ -1,76 +1,58 @@
 # Mosaic Portfolio Intelligence
 Mosaic Portfolio Intelligence
 Explainable Product Portfolio Intelligence System for Mosaic Wellness category heads.
-Live Demo
+
+# Live Demo
 https://build-a-production-quality-product.vercel.app/
-GitHub Repository
+
+# GitHub Repository
 https://github.com/sabika0103/mosaic-portfolio-intelligence/tree/main
 
-Overview
+# Overview
 This project is a deterministic portfolio intelligence system designed to help category heads decide:
 
+What to kill
 
-what to kill
+What to scale
 
+What to monitor and why
 
-what to scale
+Across 600+ SKUs.
 
-
-what to monitor
-
-
-and why
-
-
-across 600+ SKUs.
 Unlike traditional dashboards, the system focuses on:
 
-
 operational decision-making
-
-
 capital allocation
-
-
 explainability
-
-
 portfolio prioritization
 
 
 
-Key Features
+# Key Features
 
 
 Deterministic SKU classification engine
 
-
 Percentile-based benchmarking
-
 
 Taxonomy normalization
 
-
 Hidden Gem opportunity detection
-
 
 Zombie SKU identification
 
-
 MER (Marketing Efficiency Ratio) analysis
-
 
 Inventory capital intelligence
 
-
 Customer health scoring
-
 
 Executive operational dashboard
 
 
 
-Classification System
+# Classification System
+
 Zombie
 Low-performing SKUs consuming inventory or marketing capital without sufficient return.
 Hidden Gem
@@ -80,68 +62,50 @@ High-performing scalable SKUs with strong profitability and customer signals.
 Watchlist
 Mixed-signal SKUs requiring operational monitoring.
 
-Benchmarking Logic
+# Benchmarking Logic
 Products are benchmarked against operationally similar products using:
 
+Subcategory peers
 
-subcategory peers
-
-
-category fallback for low peer counts
-
+Category fallback for low peer counts
 
 This ensures benchmarking reflects realistic business behavior instead of global thresholds.
 
-Tech Stack
-
+# Tech Stack
 
 Next.js
 
-
 TypeScript
-
 
 Chart.js
 
-
 Vercel
 
+Codex
 
 
-Dashboard Philosophy
+# Dashboard Philosophy
 The system separates:
 
-
-deterministic truth generation
-from
-
-
-AI/business interpretation
-
+Deterministic truth generation
+from AI/business interpretation
 
 This improves:
 
+Explainability
 
-explainability
+Auditability
 
-
-auditability
-
-
-operational trust
+Operational trust
 
 
-Future Improvements
-
+# Future Improvements
 
 Channel-specific benchmarking
 
-
 Executive AI reasoning layer
 
-
 Time-series portfolio intelligence
-
 
 Trend monitoring
 
