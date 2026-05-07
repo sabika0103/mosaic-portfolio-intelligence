@@ -109,5 +109,3 @@ Time-series portfolio intelligence
 
 Trend monitoring
 
-
-bility.
